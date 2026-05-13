@@ -1,0 +1,18 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+
+    <test name="GroupTest">
+        <groups>
+            <run>
+                <include name="regression"/>
+            
+                <!-- <exclude name="logout"/> -->
+            </run>
+        </groups>
+
+        <classes>
+            <class name="testNgExample.Grouping"/>
+        </classes>
+    </test>
+
+</suite>

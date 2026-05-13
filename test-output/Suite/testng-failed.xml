@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="listners.ExtentReportManager"/>
+  </listeners>
+  <test thread-count="5" name="All Tests(failed)">
+    <classes>
+      <class name="listners.BaseTest">
+        <methods>
+          <include name="setup"/>
+          <include name="tearDown"/>
+          <include name="verifyFailureCase"/>
+        </methods>
+      </class> <!-- listners.BaseTest -->
+    </classes>
+  </test> <!-- All Tests(failed) -->
+</suite> <!-- Failed suite [Suite] -->
